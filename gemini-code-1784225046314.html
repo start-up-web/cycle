@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>轉動單車 CycleLife - 全台到府估價 · 實體門市賞車</title>
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0d9488">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=180&h=180&q=80">
+
+    <style>
+        /* (此處保留先前的 CSS 樣式設定，不予更動) */
+        :root {
+            --primary-color: #0d9488;
+            --primary-hover: #0f766e;
+            --secondary-color: #f97316;
+            --dark-color: #1f2937;
+            --light-bg: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+            --text-muted: #64748b;
+            --line-green: #22c55e;
+        }
+        /* ...其餘 CSS 程式碼相同... */
+    </style>
+</head>
+<body>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                // 使用 "./service-worker.js" 確保在 GitHub Pages 子目錄下正確載入
+                navigator.serviceWorker.register('./service-worker.js')
+                    .then(reg => console.log('Service Worker 註冊成功！範圍:', reg.scope))
+                    .catch(err => console.error('Service Worker 註冊失敗:', err));
+            });
+        }
+    </script>
+</body>
+</html>

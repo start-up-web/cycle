@@ -1,0 +1,22 @@
+{
+  "name": "轉動單車 CycleLife 二手單車買賣",
+  "short_name": "轉動單車",
+  "description": "全台免費到府估價，實體門市安心賞車，最專業的二手腳踏車交易平台！",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background-color": "#f8fafc",
+  "theme-color": "#0d9488",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=192&h=192&q=80",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=512&h=512&q=80",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
